@@ -1,6 +1,7 @@
 @file:Suppress("UnstableApiUsage")
 
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         mavenCentral()
         gradlePluginPortal()
@@ -13,4 +14,4 @@ dependencyResolutionManagement {
     }
 }
 
-include(":common")
+include(":common", "subprojects", ":venturing")

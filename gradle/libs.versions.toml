@@ -1,9 +1,12 @@
 [versions]
+dokka = "2.3.1"
 kotlin = "2.5.0"
 
 [libraries]
+dokka = { module = "org.jetbrains.dokka:dokka-gradle-plugin", version.ref = "dokka" }
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 
 [bundles]
+build-logic = ["dokka"]

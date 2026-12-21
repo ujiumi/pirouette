@@ -1,6 +1,13 @@
 # pirouette
 A declarative UI framework for desktop applications, abiding closely by standards set by JavaScript frameworks.
 
+## Included Opt-In Projects
+If you'd like more information on each independent projects, there is a link which will take you to each project.
+
+* [Skia for Pirouette](subprojects/skia) - Using Skiko to implement a rendering solution for Pirouette.
+* [WGPU for Pirouette]()
+* [Venturing](../venturing) - A fully components library for Pirouette. 
+
 > [!NOTE]
 > Multiplatform is currently being considered, and may be a later addition based on the requirements made
 > in the future. If you'd like to add multiplatform capabilities, please submit a pull request, and I'll see what I can
@@ -17,4 +24,4 @@ The requirements were:
 
 * Make it dead simple to the point where a JavaScript developer could pick up the main general concepts of the framework
 * Make it near comparable to Compose in terms of performance
-* 
+* Leverage newer software in order to make it as seamless as possible to transition over.
