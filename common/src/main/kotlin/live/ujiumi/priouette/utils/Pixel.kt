@@ -14,3 +14,6 @@ public value class Pixel(public val value: Int) {
 
     public operator fun rem(that: Pixel): Pixel = Pixel(value % that.value)
 }
+
+public val Int.px: Pixel
+    get() = Pixel(this)

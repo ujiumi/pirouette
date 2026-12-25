@@ -1,7 +1,7 @@
 package live.ujiumi.priouette.exception
 
 /**
- * In relation to [live.ujiumi.priouette.components.utils.AbstractPirouetteGraphics], this error is primarily thrown if
+ * In relation to [live.ujiumi.priouette.components.utils.AbstractPirouetteDrawContext], this error is primarily thrown if
  * there is no renderer supplementing the components, which should result in a non-operational renderer, resulting in
  * the interface not being drawn.
  *
